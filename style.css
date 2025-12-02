@@ -1,0 +1,191 @@
+* {
+    text-align: center;
+}
+#add{margin:auto;
+    
+}
+
+body {
+    background-color: #4c4c4c;
+}
+
+
+th {
+    background-color: white;
+    width: 20px;
+    height: 20px;
+    border: black solid 1px;
+    border-radius: 0.2em;
+}
+
+#a {
+    background: linear-gradient(red, rgb(255, 70, 70))
+}
+
+#b {
+    background-color: blue;
+}
+
+#c {
+    background-color: yellow;
+}
+
+#d {
+    background-color: green;
+}
+
+#e {
+    transition: 10s;
+    background: linear-gradient(100deg, yellowgreen, green);
+}
+
+.blue {
+    background-color: blue;
+}
+
+.red {
+    background-color: red;
+}
+
+.green {
+    background-color: green;
+}
+
+.yellow {
+    background-color: yellow;
+}
+
+div {
+    border: black 1px solid;
+    position: relative;
+    display: inline-block;
+    background-color: white;
+    width: 30px;
+    height: 30px;
+    border-radius: 1.2em;
+}
+
+.a1 {
+    position: absolute;
+    bottom: 470px;
+    left: 425px;
+    border-radius: 1.2em;
+}
+
+.a2 {
+    position: absolute;
+    bottom: 470px;
+    left: 480px;
+    border-radius: 1.2em;
+}
+
+.a3 {
+    position: absolute;
+    bottom: 400px;
+    left: 425px;
+
+    border-radius: 1.2em;
+}
+
+.a4 {
+    position: absolute;
+    bottom: 400px;
+    left: 480px;
+    border-radius: 1.2em;
+}
+
+.b1 {
+    position: absolute;
+    bottom: 470px;
+    left: 640px;
+    border-radius: 1.2em;
+}
+
+.b2 {
+    position: absolute;
+    bottom: 470px;
+    left: 700px;
+    border-radius: 1.2em;
+
+}
+
+.b3 {
+    position: absolute;
+    bottom: 400px;
+    left: 640px;
+    border-radius: 1.2em;
+
+}
+
+.b4 {
+    position: absolute;
+    bottom: 400px;
+    left: 700px;
+    border-radius: 1.2em;
+}
+
+.c1 {
+    position: absolute;
+    bottom: 240px;
+    left: 425px;
+    border-radius: 1.2em;
+
+}
+
+.c2 {
+    position: absolute;
+    bottom: 240px;
+    left: 480px;
+    border-radius: 1.2em;
+}
+
+.c3 {
+    position: absolute;
+    bottom: 175px;
+    left: 425px;
+    border-radius: 1.2em;
+}
+
+.c4 {
+    position: absolute;
+    bottom: 175px;
+    left: 480px;
+    border-radius: 1.2em;
+}
+
+.d1 {
+    position: absolute;
+    bottom: 240px;
+    left: 640px;
+    border-radius: 1.2em;
+}
+
+.d2 {
+    position: absolute;
+    bottom: 240px;
+    left: 700px;
+    border-radius: 1.2em;
+}
+
+.d3 {
+    position: absolute;
+    bottom: 175px;
+    left: 640px;
+    border-radius: 1.2em;
+}
+
+.d4 {
+    position: absolute;
+    bottom: 175px;
+    left: 700px;
+    border-radius: 1.2em;
+}
+.gray{background-color: #bfbdbd; color: white;}
+
+img {
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    bottom: 280px;
+    right: 520px;
+}
